@@ -1,0 +1,6 @@
+{
+  "name": "Banner Localizer",
+  "description": "Localize marketing banners by detecting text blocks, reviewing bounding boxes, translating copy, and verifying visual quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

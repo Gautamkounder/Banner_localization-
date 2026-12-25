@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Urbanist", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-obsidian: #03010e;
+  --color-surface: #0c091c;
+  --color-surface-elevated: #130f29;
+  --color-accent: #6e5ae6;
+  --color-accent-bright: #988bfa;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #03010e;
+    color: #e6e1f2;
+    color-scheme: dark;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  select option {
+    background-color: #0f0b24;
+    color: #ede9fe;
+  }
+}
+
+.automark-hero-bg {
+  background-color: #03010e;
+  background-image:
+    radial-gradient(ellipse 75% 46% at 50% -6%, rgba(110, 90, 230, 0.36), rgba(38, 25, 92, 0.22) 42%, transparent 74%),
+    radial-gradient(circle at 18% 28%, rgba(88, 70, 210, 0.14), transparent 36%),
+    radial-gradient(circle at 82% 24%, rgba(79, 70, 229, 0.12), transparent 38%);
+}
+
+.automark-cta {
+  background-image: linear-gradient(135deg, #7c6bf0 0%, #5b45d6 100%);
+  box-shadow: 0 8px 24px -10px rgba(110, 90, 230, 0.65);
+}
+
+.automark-cta:hover:not(:disabled) {
+  background-image: linear-gradient(135deg, #8b7bf7 0%, #6a55e3 100%);
+}
+
+.automark-panel {
+  background-color: rgba(12, 9, 28, 0.86);
+  border: 1px solid rgba(167, 139, 250, 0.18);
+  backdrop-filter: blur(12px);
+}
+
+.studio-grid-bg {
+  background-color: #070515;
+  background-image:
+    linear-gradient(to right, rgba(167, 139, 250, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(167, 139, 250, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+[data-lang="ar"] { font-family: "Noto Sans Arabic", "Noto Sans", sans-serif; }
+[data-lang="he"] { font-family: "Noto Sans Hebrew", "Noto Sans", sans-serif; }
+[data-lang="hi"],
+[data-lang="mr"] { font-family: "Noto Sans Devanagari", "Noto Sans", sans-serif; }
+[data-lang="ta"] { font-family: "Noto Sans Tamil", "Noto Sans", sans-serif; }
+[data-lang="bn"] { font-family: "Noto Sans Bengali", "Noto Sans", sans-serif; }
+[data-lang="ja"] { font-family: "Noto Sans JP", "Noto Sans", sans-serif; }
+[data-lang="ko"] { font-family: "Noto Sans KR", "Noto Sans", sans-serif; }
+[data-lang="zh-CN"] { font-family: "Noto Sans SC", "Noto Sans", sans-serif; }
+[data-lang="zh-TW"] { font-family: "Noto Sans TC", "Noto Sans", sans-serif; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
